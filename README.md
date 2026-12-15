@@ -10,3 +10,8 @@ and academic records.
 - Project Planning
 - Project Execution
 - Monitoring and Control
+
+## Project Scope
+- Manage student information.
+- Maintain academic records.
+- Track project activities.
