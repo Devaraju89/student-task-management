@@ -10,3 +10,8 @@ and academic records.
 - Project Planning
 - Project Execution
 - Monitoring and Control
+
+## Project Objectives
+- Organize student information.
+- Track academic records.
+- Improve project management.
